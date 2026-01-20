@@ -6,7 +6,7 @@ const Footer = () => {
     <footer>
       <Container>
         <Row>
-          <Col className='text-center py-3'>Copyright &copy; ProShop</Col>
+          <Col className='text-center py-3'>© CodeAlpha Internship | Built by Potluri Jaya Prakash Rao</Col>
         </Row>
       </Container>
     </footer>

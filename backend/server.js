@@ -11,7 +11,8 @@ import userRoutes from './routes/userRoutes.js'
 import orderRoutes from './routes/orderRoutes.js'
 import uploadRoutes from './routes/uploadRoutes.js'
 
-dotenv.config()
+dotenv.config({ path: './backend/.env' })
+console.log('MONGO_URI:', process.env.MONGO_URI)
 
 connectDB()
 
